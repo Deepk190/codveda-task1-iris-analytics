@@ -1,0 +1,51 @@
+================================================================================
+                        PROJECT REPORT: TASK 1
+                  DATA CLEANING & PREPROCESSING
+================================================================================
+
+INTERN DETAILS:
+---------------
+Name: Deepak Verma
+Role: Data Analytics Intern
+Company: Codveda Technologies
+Task Title: Task 1 - Data Cleaning and Preprocessing
+
+1. INTRODUCTION
+----------------
+Data cleaning is a critical step in the Data Analytics pipeline. Raw datasets 
+frequently contain missing entries, duplicate rows, and inconsistent formatting 
+that can compromise analytical accuracy. This report outlines the systematic 
+cleaning procedure applied to the Iris dataset.
+
+2. OBJECTIVES
+-------------
+- Import raw dataset into Pandas DataFrame.
+- Identify and remove duplicate observations.
+- Standardize column names and text casing.
+- Impute missing numerical records using statistical measures (Median).
+- Engineer calculated features (Ratios & Surface Areas) to add analytical value.
+- Export clean dataset as 'cleaned_iris_dataset.csv'.
+
+3. METHODOLOGY & CODE LOGIC
+---------------------------
+- Tooling: Python 3.x, Pandas library, NumPy library.
+- Deduplication: Executed `df.drop_duplicates()` to filter out redundant rows.
+- Missing Values: Used conditional checks with `fillna(median)` to maintain 
+  distribution symmetry without introducing outlier distortion.
+- Feature Creation: Applied `np.where()` for robust zero-division handling 
+  while calculating length-to-width ratios.
+
+4. KEY RESULTS & SUMMARY
+------------------------
+- Duplicate Records Removed: [Number of rows removed, e.g., 1 or 3]
+- Null Values Handled: Imputed successfully with median values.
+- New Features Added: 'sepal_ratio', 'petal_ratio', 'sepal_area', 'petal_area'.
+- Final Record Count: [Final Cleaned Row Count] rows and [Column Count] columns.
+
+5. CONCLUSION
+-------------
+The raw dataset has been successfully processed into a clean, standardized, and 
+enriched format. The output 'cleaned_iris_dataset.csv' is structurally sound 
+and ready for Exploratory Data Analysis (EDA) and Dashboard integration.
+
+================================================================================
